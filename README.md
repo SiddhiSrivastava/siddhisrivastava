@@ -1,15 +1,18 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Siddhi Srivastava, machine learning researcher. B.Tech CSE (AI and ML), University of Delhi. A deep-space background with a dense star field, a blue and indigo nebula and a few bright stars. Under the label Research focus, topics appear one at a time: Physics-Informed Neural Networks, Uncertainty Quantification, Neural Operators, Inverse Problems, Cerebral Hemodynamics and Explainable AI.">
+</p>
+ 
 # Hi, I'm Siddhi Srivastava
-
+ 
 B.Tech CSE (AI & ML), University of Delhi (Class of 2027), student at the Faculty of Technology.
 I work on trustworthy, physics-informed machine learning: uncertainty quantification,
 neural operators and interpretability for sparse, noisy data in clinical and
 environmental inverse problems.
-
+ 
 ## Research interests
 - Physics-informed neural networks (PINNs) and neural operators (FNO, PINO)
 - Uncertainty quantification: Bayesian, ensemble and conformal methods
 - Explainable AI for scientific and engineering applications
-
  
 ## Selected research projects
  
