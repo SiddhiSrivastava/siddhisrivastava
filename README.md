@@ -10,21 +10,25 @@ environmental inverse problems.
 - Uncertainty quantification: Bayesian, ensemble and conformal methods
 - Explainable AI for scientific and engineering applications
 
-## Selected projects
-- [uq-hidden-fluid-mechanics](link): benchmark of UQ methods on Womersley flow
-- [pinn-stenotic-flow-re-pe-inference](link): Re and Pe inference within ~1% of true values
-- [fno-pino-darcy-reproduction](link): reproduction study of FNO and PINO
-- [generative-replay-class-incremental](link): 96.85% avg accuracy, 1.97% forgetting on Split MNIST
-
+ 
+## Selected research projects
+ 
+Code for these projects is currently private. Results are summarised here, and I'm happy to share code or details on request.
+ 
+- **Comparing uncertainty methods for flow-field recovery.** Compared ensemble, dropout, Bayesian and conformal approaches on pulsatile flow with known ground truth. All methods were overconfident. Split-conformal calibration fixed this under noise but not under temporal extrapolation, and a single calibrated network nearly matched the ensemble at about one fifth of the training cost.
+- **Inferring flow parameters in a narrowed channel with PINNs.** Both dimensionless flow parameters recovered within about 1% of the true values from concentration data alone, with unobserved velocity and pressure reproduced to 7–10% error.
+- **Neural operator reproduction study on 2D Darcy flow.** Reproduced Li et al. (ICLR 2021; arXiv:2111.03794) using the authors' public code.
+- **Generative replay for continual learning.** 96.85% average accuracy and 1.97% forgetting on Split MNIST.
+ 
 ## Publications
-- IEEE VLSID 2026: Leveraging XAI for Semiconductor Electrical Parameter Characterization using ML
-- Springer MNDCS 2025: On the Efficacy of SG-SOI, DG, and GP-MOSFET Architectures for Space Applications
-- ICPRAI 2026 (in press): 3D Hemodynamic Prediction for Cerebral Aneurysms via Hidden Fluid Mechanics and PINNs
-
-Full list on [Google Scholar](link).
-
-## Tech
-Python · PyTorch · TensorFlow · DeepXDE · Scikit-learn · NumPy/SciPy · Docker · Git
-
+ 
+- **IEEE VLSID 2026**: Leveraging XAI for Semiconductor Electrical Parameter Characterization using ML ([DOI](https://doi.org/10.1109/VLSID68508.2026.00060))
+- **Springer MNDCS 2025**: On the Efficacy of SG-SOI, DG, and GP-MOSFET Architectures for Space Applications ([DOI](https://doi.org/10.1007/978-981-92-0217-1_29))
+- **ICPRAI 2026** (in press): 3D Hemodynamic Prediction for Cerebral Aneurysms via Hidden Fluid Mechanics and PINNs
+ 
+Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=wN5BIJgAAAAJ).
+ 
 ## Contact
-siddhisrivastava30@ce.du.ac.in · [LinkedIn](link)
+ 
+siddhisrivastava30@ce.du.ac.in · [LinkedIn](https://linkedin.com/in/siddhisrivastava)
+ 
